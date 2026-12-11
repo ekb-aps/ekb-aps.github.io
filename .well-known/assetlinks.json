@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.urgups.pyshma",
+      "sha256_cert_fingerprints": [
+        "01:FF:0B:9F:52:95:D4:67:22:36:34:62:2F:92:A1:E7:E2:61:9F:B2:95:01:3E:0D:9F:41:D6:B3:48:4E:34:B7"
+      ]
+    }
+  }
+]
